@@ -1,0 +1,12 @@
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Logs gerados pelo projeto
+organizer_log.csv
